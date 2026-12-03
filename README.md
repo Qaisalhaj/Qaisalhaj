@@ -17,11 +17,6 @@ I build web applications, backend tooling and data analysis projects in TypeScri
   </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/58a6ff/Qaisalhaj" />
-  <img alt="Contribution graph" width="100%" src="https://ghchart.rshah.org/0969da/Qaisalhaj" />
-</picture>
-
 ## Selected projects
 
 | Project | Description | Tech |
